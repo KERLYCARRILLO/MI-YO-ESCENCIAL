@@ -1,0 +1,170 @@
+body {
+    background-color:hsl(312, 98%, 65%);;
+}
+
+.encabezado {
+    background-color: #fac9ff;
+    text-align: center;
+    color: rgb(251, 120, 236);
+    font-size: 20px;
+    border-color: rgb(253, 0, 223);
+    height: 100px;
+    background-image:url(descarga.jpeg);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 20px;
+}
+.menu {
+    background-color: #fac9;
+    text-align: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgb(255, 0, 212);
+    font-size: 25px;
+}
+.menu a {
+    color: rgb(255, 0, 217);
+    text-decoration: dashed;
+    padding: 14px 20px;
+    display: inline-block;
+    background-color: #dec2dd;
+    border-radius: 10px;
+}
+
+.interes-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 15px;
+    margin-bottom: 10px; 
+    float: left; 
+    border-radius: 8px;
+}
+.interes-item {
+    clear: both; 
+    margin-bottom: 30px; 
+    padding-bottom: 15px; 
+    border-bottom: 1px solid #ff92f9; 
+    overflow: auto; 
+}
+.interes h3 {
+    text-align: center;
+    margin-top: 40px;    
+    margin-bottom: 20px;
+}
+.interes {
+    background-color: #ffc8fc;
+    margin-bottom: 8px;
+    padding: 12px;
+    border-radius: 5px;
+    overflow: auto; 
+}
+
+.interes ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.galeria {
+    text-align: center;
+    background-color: #ae7ab4;
+}
+.galeria img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #ddd;
+    width: 200px; 
+    height: 200px; 
+    object-fit: cover; 
+}
+.grid-galeria {
+    display: flex;     
+    flex-wrap: wrap;   
+    justify-content: space-between; 
+    gap: 20px;         
+    padding: 20px 0;
+}
+.informacion h2 {
+    text-align: center;
+    margin-top: 60px;    
+    margin-bottom: 60px;
+    color: #e92da1;
+}
+.informacion{
+    background-color: rgb(202, 162, 200);
+        text-align: left;
+        border-radius: 30px;  
+}
+
+.fotos-grid {
+    display: flex; 
+    justify-content: center; 
+    gap: 70px; 
+    margin: 30px auto 30px auto;
+}
+.soy p{
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+    text-align: left;
+    font-size: 1.45em; 
+}
+.foto-sobre-mi {
+    width: 120px;       
+    height: 120px;       
+    object-fit: cover;   
+    border-radius: 30px;  
+    border: 3px solid #ff03f2; 
+}
+
+.pie {
+    text-align: left;
+    background-color: rgb(255, 181, 218);
+    border-width: 1px 2px;
+    border-radius: 5 px;
+    border-color: rgb(255, 0, 212);
+    margin: 0 auto;
+}
+.social img{
+    width: 30px; 
+    height: 30px;
+    margin: 0 5px; 
+    border-radius: 5px; 
+    object-fit: cover;
+    background-color: rgb(255, 219, 246);
+    margin: 10px auto; 
+    padding: 30px;
+    border-radius: 8px; 
+    align-content: left;
+    align-items: left;
+}
+.presentacion {
+    width: 80%; 
+    max-width: 900px; 
+    margin: 40px auto; 
+    padding: 30px;
+    background-color: #f7abea; 
+    border-radius: 10px; 
+}
+.musica{
+    align-items: center;
+    align-content: center;
+    background-color: #c996f3;
+    display: flex; 
+    justify-content: center; 
+    flex-direction: column;
+}
+.artista-info{
+    background-color: #fac9ff;
+}
+.artista-info p {
+    line-height: 1.6;
+}
+
+.video-container {
+    padding: 10px 0;
+}
+
